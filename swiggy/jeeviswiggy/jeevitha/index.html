@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swiggy</title>
+    <link rel="stylesheet" href="./style.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"/>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  </head>
+  <body>
+    <nav class="swiggy-nav">
+      <div class="nav-left">
+        <img src="swiggy.png" alt="Swiggy" />
+        <span>Swiggy</span>
+      </div>
+
+      <div class="nav-right">
+        <a href="#">Swiggy Corporate</a>
+        <a href="#">Partner with us</a>
+        <button class="app-btn">Get the App ↗</button>
+        <button class="signin-btn">Sign in</button>
+      </div>
+    </nav> 
+
+    
+    <section class="hero">
+      
+      <img src="side1.png" class="side-img left-img" />
+      <img src="side2.png" class="side-img right-img" />
+
+      <h1>
+        Order food & groceries. Discover <br> best restaurants. Swiggy it!
+      </h1>
+
+      
+      <div class="hero-content">
+        <div class="search-boxes">
+          <div class="input-wrapper">
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="text" placeholder="Enter your delivery location" />
+          </div>
+
+          <div class="input-wrapper">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="text"
+              placeholder="Search for restaurant, item or more"
+            />
+          </div>
+        </div>
+
+       
+        <div class="bottom-cards">
+          <a href="https://www.swiggy.com/instamart?entryId=1234&entryName=mainTileEntry4&v=1"><img src="./10003.png" alt="" /></a>
+          <a href="https://www.swiggy.com/restaurants"><img src="./10002.png" alt="" /></a>
+          <img src="./10001 (1).png" alt="" />
+        </div>
+      </div>
+
+      <button></button>
+    </section> <br><br>
+
+    <section class="food-slider-section">
+      <h2>Order our best food options</h2>
+
+      <div class="slider-wrapper">
+        <button class="arrow left" onclick="scrollLeft()">&#10094;</button>
+
+        <div class="food-slider" id="foodSlider">
+          <div class="food-item"><img src="./biriyani.png" /></div>
+          <div class="food-item"><img src="./southindian.png" /></div>
+          <div class="food-item"><img src="./paratha.png" /></div>
+          <div class="food-item"><img src="./cake.png" /></div>
+          <div class="food-item"><img src="./burger.png" /></div>
+          <div class="food-item"><img src="./pizza.png" /></div>
+          <div class="food-item"><img src="./shawarma.png" /></div>
+          <div class="food-item"><img src="./noodles.png" /></div>
+          <div class="food-item"><img src="./roles.png" /></div>
+          <div class="food-item"><img src="./icecream.png" /></div>
+          <div class="food-item"><img src="./pasta.png" /></div>
+          <div class="food-item"><img src="./salad.png" /></div>
+          <div class="food-item"><img src="./shake.png" /></div>
+          <div class="food-item"><img src="./paratha.png" /></div>
+          <div class="food-item"><img src="./pastry.png" /></div>
+          <div class="food-item"><img src="./north.png" /></div>
+          <div class="food-item"><img src="./dosa.png" /></div>
+          <div class="food-item"><img src="./vada.png" /></div>
+          <div class="food-item"><img src="./tea.png" /></div>
+          <div class="food-item"><img src="./10020.png" /></div>
+        </div>
+
+        <button class="arrow right" onclick="scrollRight()">&#10095;</button>
+      </div>
+    </section>
+
+    <section class="single-row-section">
+      <h2>Shop Groceries On Instamart</h2>
+
+      <div class="single-slider-wrapper">
+        <button class="arrow left" id="leftBtn">&#10094;</button>
+
+        <div class="single-slider" id="singleSlider">
+          <img src="./veg1.png" />
+          <img src="./veg2.png" />
+          <img src="./veg3.png" />
+          <img src="./veg4.png" />
+          <img src="./veg5.png" />
+          <img src="./veg6.png" />
+          <img src="./veg7.png" />
+          <img src="./veg8.png" />
+          <img src="./veg9.png" />
+          <img src="./veg10.png" />
+        </div>
+
+        <button class="arrow right" id="rightBtn">&#10095;</button>
+      </div>
+    </section> <br><br>
+
+    <img src="./slide.png" class="img-fluid" alt="..." /> <br><br>
+
+    <section class="city-section">
+      <h2>Cities with food delivery</h2>
+
+      <div class="city-grid">
+        <button>Order food online in <br />Bangalore</button>
+        <button>Order food online in <br />Gurgaon</button>
+        <button>Order food online in <br />Hyderabad</button>
+        <button>Order food online in <br />Delhi</button>
+
+        <button>
+          Order food online in <br />
+          Mumbai
+        </button>
+        <button>Order food online in <br />Pune</button>
+        <button>Order food online in <br />Kolkata</button>
+        <button>Order food online in <br />Chennai</button>
+
+        <button>Order food online in <br />Ahmedabad</button>
+        <button>Order food online in <br />Chandigarh</button>
+        <button>Order food online in <br />Jaipur</button>
+
+        <button class="show-more">
+          Show More <i class="fa-solid fa-angle-down"></i>
+        </button>
+      </div>
+    </section>
+
+    <section class="city-section-2">
+      <h2>Cities With Grocery Delivery</h2>
+
+      <div class="city-grid-2">
+        <button>Order food online <br />in Bangalore</button>
+        <button>Order food online in <br />Gurgaon</button>
+        <button>Order food online in <br />Hyderabad</button>
+        <button>Order food online in <br />Delhi</button>
+
+        <button>Order food online in <br />Mumbai</button>
+        <button>Order food online in <br />Pune</button>
+        <button>Order food online in <br />Kolkata</button>
+        <button>Order food online in <br />Chennai</button>
+
+        <button>Order food online in <br />Ahmedabad</button>
+        <button>Order food online in <br />Chandigarh</button>
+        <button>Order food online in <br />Jaipur</button>
+
+        <button class="show-more-2">
+          Show More <i class="fa-solid fa-angle-down"></i>
+        </button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="logo-section">
+          <img
+            src="./last.png"
+            alt=""
+            style="width: 40px; position: relative; margin-right: 200px"
+          />
+
+          <h1 style="position: relative; margin-left: 50px; bottom: 42px">
+            Swiggy
+          </h1>
+          <p style="position: relative; bottom: 30px; margin-right: 40px">
+            © 2025 Swiggy Limited
+          </p>
+        </div>
+
+        <div class="col">
+          <h3>Company</h3>
+          <a href="#">About Us</a><br />
+          <a href="#">Swiggy Corporate</a><br />
+          <a href="#">Careers</a><br />
+          <a href="#">Team</a><br />
+          <a href="#">Swiggy One</a><br />
+          <a href="#">Swiggy Instamart</a><br />
+          <a href="#">Swiggy Dineout</a><br />
+          <a href="#">Minis</a><br />
+          <a href="#">Pyng</a><br />
+        </div>
+
+        <div class="col">
+          <h3>Contact us</h3>
+          <a href="#">Help & Support</a><br />
+          <a href="#">Partner With Us</a><br />
+          <a href="#">Ride With Us</a><br /><br /><br /><br /><br /><br />
+
+          <h3 class="legal">Legal</h3>
+          <a href="#">Terms & Conditions</a><br />
+          <a href="#">Cookie Policy</a><br />
+          <a href="#">Privacy Policy</a><br />
+        </div>
+
+        <div class="col">
+          <h3>Available in:</h3>
+          <a href="#">Bangalore</a><br />
+          <a href="#">Gurgaon</a><br />
+          <a href="#">Hyderabad</a><br />
+          <a href="#">Delhi</a><br />
+          <a href="#">Mumbai</a><br />
+          <a href="#">Pune</a><br />
+          <select class="city-select">
+            <br />
+            <option>685 cities</option>
+          </select>
+        </div>
+
+        <div class="col">
+          <h3>Life at Swiggy</h3>
+          <a href="#">Explore With Swiggy</a><br />
+          <a href="#">Swiggy News</a><br />
+          <a href="#">Snackables</a
+          ><br /><br /><br /><br /><br /><br /><br /><br />
+
+          <h3 class="social-title">Social Links</h3>
+          <div class="social-icons">
+            <span><i class="fa-brands fa-linkedin"></i></span>
+            <span><i class="fa-brands fa-instagram"></i></span>
+            <span><i class="fa-brands fa-facebook-f"></i></span>
+            <span><i class="fa-brands fa-twitter"></i></span>
+            <span><i class="fa-brands fa-pinterest"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="length1">
+        <hr />
+      </div>
+
+      <div class="app-section">
+        <p><b>For better experience, download the Swiggy app now</b></p>
+        <div class="apps">
+          <img src="./app.png" width="40" />
+        </div>
+        <div class="now">
+          <img
+            src="./app1.png"
+            alt=""
+            width="150px"
+            style="position: relative; margin-left: 700px; bottom: 10px"
+          />
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const slider = document.getElementById("foodSlider");
+
+      function scrollLeft() {
+        slider.scrollBy({
+          left: -300,
+          behavior: "smooth",
+        });
+      }
+
+      function scrollRight() {
+        slider.scrollBy({
+          left: 300,
+          behavior: "smooth",
+        });
+      }
+    </script>
+
+    <script>
+      $(document).ready(function () {
+        const scrollAmount = 300;
+
+        $("#rightBtn").click(function () {
+          $("#singleSlider").animate(
+            {
+              scrollLeft: "+=" + scrollAmount,
+            },
+            400
+          );
+        });
+
+        $("#leftBtn").click(function () {
+          $("#singleSlider").animate(
+            {
+              scrollLeft: "-=" + scrollAmount,
+            },
+            400
+          );
+        });
+      });
+    </script>
+  </body>
+</html>
